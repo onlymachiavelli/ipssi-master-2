@@ -1,0 +1,49 @@
+# Pentest lab (Docker version of Exemple 01)
+#   kali        192.168.56.10   attacker  (lab + internet)
+#   msf2        192.168.56.101  Metasploitable 2 target (lab ONLY, no internet)
+#   juiceshop   192.168.56.102  OWASP Juice Shop target (lab ONLY, no internet)
+
+name: pentest-lab
+
+networks:
+  lab:                      # isolated network: "internal" = no route to the internet
+    internal: true
+    ipam:
+      config:
+        - subnet: 192.168.56.0/24
+  internet:                 # only Kali joins this one (updates, apt, etc.)
+    driver: bridge
+
+services:
+  kali:
+    build: ./kali
+    image: pentest-lab/kali
+    container_name: kali
+    hostname: kali
+    cap_add: [NET_ADMIN, NET_RAW]   # needed for nmap SYN/OS scans, raw packets
+    networks:
+      internet: {}
+      lab:
+        ipv4_address: 192.168.56.10
+    volumes:
+      - ./work:/root/work           # your notes/reports/loot, kept on Windows
+    stdin_open: true
+    tty: true
+    command: sleep infinity
+
+  msf2:
+    image: tleemcjr/metasploitable2
+    container_name: msf2
+    hostname: metasploitable
+    networks:
+      lab:
+        ipv4_address: 192.168.56.101
+    tty: true
+    command: sh -c "/bin/services.sh && tail -f /dev/null"
+
+  juiceshop:
+    image: bkimminich/juice-shop
+    container_name: juiceshop
+    networks:
+      lab:
+        ipv4_address: 192.168.56.102
