@@ -17,5 +17,10 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     && (gunzip -f /usr/share/wordlists/rockyou.txt.gz || true) \
     && rm -rf /var/lib/apt/lists/*
 
+# OSINT tools (Exemple 02)
+RUN apt-get update && apt-get install -y --no-install-recommends \
+      whois jq theharvester \
+    && rm -rf /var/lib/apt/lists/*
+
 WORKDIR /root/work
 CMD ["bash"]
