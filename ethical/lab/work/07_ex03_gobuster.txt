@@ -1,0 +1,32 @@
+# Commande : gobuster dir -u http://$CIBLE -w /usr/share/wordlists/dirb/common.txt -t 20
+# ------------------------------------------------------------
+===============================================================
+Gobuster v3.8.2
+by OJ Reeves (@TheColonial) & Christian Mehlmauer (@firefart)
+===============================================================
+[+] Url:                     http://192.168.56.101
+[+] Method:                  GET
+[+] Threads:                 20
+[+] Wordlist:                /usr/share/wordlists/dirb/common.txt
+[+] Negative Status codes:   404
+[+] User Agent:              gobuster/3.8.2
+[+] Timeout:                 10s
+===============================================================
+Starting gobuster in directory enumeration mode
+===============================================================
+.htpasswd            (Status: 403) [Size: 296]
+.hta                 (Status: 403) [Size: 291]
+.htaccess            (Status: 403) [Size: 296]
+cgi-bin/             (Status: 403) [Size: 295]
+dav                  (Status: 301) [Size: 319] [--> http://192.168.56.101/dav/]
+index.php            (Status: 200) [Size: 891]
+index                (Status: 200) [Size: 891]
+phpMyAdmin           (Status: 301) [Size: 326] [--> http://192.168.56.101/phpMyAdmin/]
+phpinfo              (Status: 200) [Size: 48030]
+phpinfo.php          (Status: 200) [Size: 48042]
+server-status        (Status: 403) [Size: 300]
+test                 (Status: 301) [Size: 320] [--> http://192.168.56.101/test/]
+twiki                (Status: 301) [Size: 321] [--> http://192.168.56.101/twiki/]
+===============================================================
+Finished
+===============================================================

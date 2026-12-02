@@ -1,0 +1,7 @@
+# Commande : curl -s http://$CIBLE/ | grep -o 'href="[^"]*"'
+# ------------------------------------------------------------
+href="/twiki/"
+href="/phpMyAdmin/"
+href="/mutillidae/"
+href="/dvwa/"
+href="/dav/"

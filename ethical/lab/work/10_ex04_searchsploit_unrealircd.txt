@@ -1,0 +1,11 @@
+# Commande : searchsploit unrealircd
+# ------------------------------------------------------------
+---------------------------------------------- ---------------------------------
+ Exploit Title                                |  Path
+---------------------------------------------- ---------------------------------
+[01;31m[KUnrealIRCd[m[K 3.2.8.1 - Backdoor Command Executi | linux/remote/16922.rb
+[01;31m[KUnrealIRCd[m[K 3.2.8.1 - Local Configuration Stac | windows/dos/18011.txt
+[01;31m[KUnrealIRCd[m[K 3.2.8.1 - Remote Downloader/Execut | linux/remote/13853.pl
+[01;31m[KUnrealIRCd[m[K 3.x - Remote Denial of Service (Do | windows/dos/27407.pl
+---------------------------------------------- ---------------------------------
+Shellcodes: No Results

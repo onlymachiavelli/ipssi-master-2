@@ -1,0 +1,18 @@
+# Commande : searchsploit samba 3.0
+# ------------------------------------------------------------
+---------------------------------------------- ---------------------------------
+ Exploit Title                                |  Path
+---------------------------------------------- ---------------------------------
+[01;31m[KSamba[m[K [01;31m[K3.0[m[K.10 (OSX) - 'lsa_io_trans_names' Hea | osx/remote/16875.rb
+[01;31m[KSamba[m[K [01;31m[K3.0[m[K.10 < 3.3.5 - Format String / Securi | multiple/remote/10095.txt
+[01;31m[KSamba[m[K [01;31m[K3.0[m[K.20 < [01;31m[K3.0[m[K.25rc3 - 'Username' map scr | unix/remote/16[01;31m[K320[m[K.rb
+[01;31m[KSamba[m[K [01;31m[K3.0[m[K.21 < [01;31m[K3.0[m[K.24 - LSA trans names Heap  | linux/remote/9950.rb
+[01;31m[KSamba[m[K [01;31m[K3.0[m[K.24 (Linux) - 'lsa_io_trans_names' H | linux/remote/16859.rb
+[01;31m[KSamba[m[K [01;31m[K3.0[m[K.24 (Solaris) - 'lsa_io_trans_names' | solaris/remote/16329.rb
+[01;31m[KSamba[m[K [01;31m[K3.0[m[K.27a - 'send_mailslot()' Remote Buff | linux/dos/4732.c
+[01;31m[KSamba[m[K [01;31m[K3.0[m[K.29 (Client) - 'receive_smb_raw()' B | multiple/dos/5712.pl
+[01;31m[KSamba[m[K [01;31m[K3.0[m[K.4 - SWAT Authorisation Buffer Overf | linux/remote/364.pl
+[01;31m[KSamba[m[K < [01;31m[K3.0[m[K.20 - Remote Heap Overflow         | linux/remote/7701.txt
+[01;31m[KSamba[m[K < 3.6.2 (x86) - Denial of Service (DoS) | linux_x86/dos/36741.py
+---------------------------------------------- ---------------------------------
+Shellcodes: No Results
